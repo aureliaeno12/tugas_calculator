@@ -1,10 +1,10 @@
-package com.nandaadisaputra.calculator
+package com.aureliaeno.calculator
 
 import android.os.Bundle
 import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
-import com.nandaadisaputra.calculator.databinding.ActivityMainBinding
+import com.aureliaeno.calculator.databinding.ActivityMainBinding
 import net.objecthunter.exp4j.ExpressionBuilder
 
 // Kelas utama dari aplikasi kalkulator

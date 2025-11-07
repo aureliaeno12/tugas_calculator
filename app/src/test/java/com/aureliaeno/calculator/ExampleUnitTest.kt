@@ -1,4 +1,4 @@
-package com.nandaadisaputra.calculator
+package com.aureliaeno.calculator
 
 import org.junit.Test
 

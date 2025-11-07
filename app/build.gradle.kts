@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.nandaadisaputra.calculator"
+    namespace = "com.aureliaeno.calculator"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.nandaadisaputra.calculator"
+        applicationId = "com.aureliaeno.calculator"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
